@@ -8,7 +8,7 @@ Slight Fimulator is a flight simulator game. It is categorized as a driving game
 **CONDITIONS FOR WIN**
 
 - Score 1 point: Fly the aircraft to the objective marker
-- Complete the game: Reach a score of 10 with less than 100% aircraft damage
+- Complete the game: Reach a score of 10 with less than 100% aircraft damage then land safely
 
 **CONDITIONS FOR LOSS**
 
@@ -16,8 +16,8 @@ Slight Fimulator is a flight simulator game. It is categorized as a driving game
 - Fly outside the game area
 - Aircraft damaged
   - Overspeed
-  - Running engines over 100% power
-- Climb above service ceiling ~40,000
+  - Running engines over 75% power
+- Climb above service ceiling (20,000m)
 
 
 # Screens
@@ -51,6 +51,8 @@ After displaying the above crash screen for a few seconds, the game switches to 
 ## Variables
 
 **AIRCRAFT**
+
+- All of this is stored in an Aircraft object
 
 - Pitch (deg)
 - Roll (deg)
@@ -100,9 +102,10 @@ After displaying the above crash screen for a few seconds, the game switches to 
 | Bank right | → |
 | Set throttle to OFF | F1 |
 | Decrease throttle | F2 |
-| Increase throttle | F3 |
-| Set throttle to FULL | F4 |
-| Center controls and throttle | Z |
+| Set throttle to 25% | F3 |
+| Increase throttle | F4 |
+| Set throttle to 75% | F5 |
+| Center controls and throttle | A |
 
 
 
